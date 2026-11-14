@@ -1,4 +1,9 @@
-<p align="center"><img src="images/lockup-dark.svg" width="220" alt="zap"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/lockup-dark.svg">
+    <img src="images/lockup-light.svg" width="220" alt="zap">
+  </picture>
+</p>
 
 **zap deletes the git worktrees your coding agents leave behind once you've merged their work. You can undo it.**
 
