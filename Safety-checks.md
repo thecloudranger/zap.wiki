@@ -11,7 +11,7 @@ A `merged` or `empty` status means the branch's work is safe. Before removing th
 | `keep-ignored` | No ignored files that match `keep_ignored`, such as `.env` or keys |
 | `old-enough` | Nothing in it changed within `min_age` (1 day by default) |
 | `not-cwd` | You aren't running zap from inside it |
-| `not-in-use` | No shell, editor or agent has a process working inside it |
+| `not-in-use` | No shell, terminal editor or agent started inside it is still running. zap can't yet tell when a GUI editor like VS Code has the folder open, so close it before you clean |
 
 zap runs the checks when it lists worktrees and again right before removing each one.
 

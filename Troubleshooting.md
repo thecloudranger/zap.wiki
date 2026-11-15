@@ -14,7 +14,7 @@ A [safety check](Safety-checks) failed. `zap clean --dry-run` prints the reason 
 |---|---|
 | holds ignored `.env` | Move the file out, or remove its pattern from `keep_ignored` |
 | active within `min_age` | Wait, or lower `min_age` in `.zap` |
-| a process is working in it | Close the editor, shell or agent that has it open |
+| a process is working in it | Exit the shell, terminal editor or agent running in it |
 | uncommitted changes | Commit, stash or discard them |
 | locked | Unlock it with `git worktree unlock <path>`, or, if the lock is stale, `zap clean --unlock-stale` |
 
