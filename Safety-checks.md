@@ -33,4 +33,12 @@ Add your own patterns in [the .zap file](The-zap-file). To let zap remove the wo
 
 ## Locks
 
-Some tools lock a worktree while they use it. If the lock names a process that is no longer running, zap reports it as stale. `zap clean --unlock-stale` releases a stale lock, so the worktree can go if it passes the other checks. zap never releases a lock held by a running process.
+Some tools lock a worktree while they use it. If the lock names a process that is no longer running, zap reports it as stale. `zap clean --unlock-stale` releases a stale lock, so the worktree can go if it passes the other checks. zap never releases a lock held by a running process, with one exception you have to ask for.
+
+Claude Code locks a subagent's worktree while the agent works, and a helper process can keep holding the lock after the agent finished. zap releases such a lock only when you pass `--unlock-finished` to `zap clean`, or press `u` in the picker, and only when all of these hold:
+
+- the lock names Claude and this worktree's agent
+- Claude Code's own record of that agent (`~/.claude/projects/.../subagents/agent-<id>.meta.json`) says it finished
+- every other check passes
+
+zap reads the record again just before removing the worktree, and skips it if the agent is no longer marked finished.

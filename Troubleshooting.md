@@ -16,7 +16,7 @@ A [safety check](Safety-checks) failed. `zap clean --dry-run` prints the reason 
 | active within `min_age` | Wait, or lower `min_age` in `.zap` |
 | a process is working in it | Exit the shell, terminal editor or agent running in it |
 | uncommitted changes | Commit, stash or discard them |
-| locked | Unlock it with `git worktree unlock <path>`, or, if the lock is stale, `zap clean --unlock-stale` |
+| locked | Unlock it with `git worktree unlock <path>`. If the lock is stale, `zap clean --unlock-stale`; if Claude Code says the agent finished, `zap clean --unlock-finished` or `u` in the picker |
 
 ## `zap clean` says it changes nothing
 

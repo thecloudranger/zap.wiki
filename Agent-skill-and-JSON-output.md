@@ -12,7 +12,7 @@ curl -fsSL https://raw.githubusercontent.com/thecloudranger/zap/main/skills/zap/
 
 Then ask it something like "which of my worktrees can go?".
 
-The skill tells the agent never to run `zap init`, `--unlock-stale` or `zap schedule on` unless you ask, and never to accept the disclaimer for you. A `zap clean` from an agent fails with exit code `4` until you've accepted the disclaimer once in your own terminal.
+The skill tells the agent never to run `zap init`, `--unlock-stale`, `--unlock-finished` or `zap schedule on` unless you ask, and never to accept the disclaimer for you. A `zap clean` from an agent fails with exit code `4` until you've accepted the disclaimer once in your own terminal.
 
 ## JSON output
 

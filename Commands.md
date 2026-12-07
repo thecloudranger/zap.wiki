@@ -29,6 +29,7 @@ Every command takes `--help`. Commands marked **reads only** never change anythi
 | `--json` | `scan`, `explain`, `clean`, `check`, `map`, `history`, `undo`, `roots` | Machine-readable output. See [JSON output](Agent-skill-and-JSON-output) |
 | `--no-size` | `scan` | Skip measuring disk use |
 | `--unlock-stale` | `clean` | Release locks whose process is no longer running |
+| `--unlock-finished` | `clean`, `zap` | Release locks Claude Code keeps on a subagent's worktree after the agent finished (`u` in the picker) |
 
 ## Other flags
 

@@ -17,6 +17,8 @@ The top bar splits everything into four parts:
 
 Below it, each kind is broken down by agent or project. `--top 5` lists more projects under each.
 
+Newer Claude Code versions keep each session's scratchpad in `/tmp/claude-<uid>/s/<id>`, which says nothing about the project. zap names each of these folders by the session that used it: it reads the transcripts written since the folder appeared and picks the one that wrote files into it, or else mentions it most often. The row shows that session's title and project. A folder no transcript mentions shows as `session <id>`. The name is a best guess: a session that only talked about another session's folder can win when the owner's transcript is gone.
+
 ## zap leaves these alone
 
 zap deletes worktrees and nothing else on this map. Claude Code and Codex need their transcripts to resume a session, and running agents use their temp sessions.
